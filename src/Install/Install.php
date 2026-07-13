@@ -36,6 +36,8 @@ class Install extends AbstractInstall
             ->string('name', 50)->null()->index()
             ->string('email', 125)->null()->index()
             ->string('phone', 25)->null()->index()
+            ->bool('email_verified')->default(false)->index()
+            ->bool('phone_verified')->default(false)->index()
             ->bool('pending')->default(false)->index()
             ->bool('enabled')->default(false)->index()
             ->index('#unique', 'uid')->unique()

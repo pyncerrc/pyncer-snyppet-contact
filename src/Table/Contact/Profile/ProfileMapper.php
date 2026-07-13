@@ -2,6 +2,7 @@
 namespace Pyncer\Snyppet\Contact\Table\Contact\Profile;
 
 use Pyncer\Data\Mapper\AbstractMapper;
+use Pyncer\Data\Mapper\MapperResultInterface;
 use Pyncer\Data\MapperQuery\MapperQueryInterface;
 use Pyncer\Data\Model\ModelInterface;
 use Pyncer\Snyppet\Contact\Table\Contact\Profile\ProfileModel;
@@ -39,6 +40,19 @@ class ProfileMapper extends AbstractMapper
                 'uid' => $uid,
             ],
             $mapperQuery
+        );
+    }
+
+    public function selectAllByContactId(
+        int $contactId,
+        ?MapperQueryInterface $mapperQuery = null,
+    ): MapperResultInterface
+    {
+        return $this->selectAllByColumns(
+            [
+                'contact_id' => $contactId,
+            ],
+            $mapperQuery,
         );
     }
 }

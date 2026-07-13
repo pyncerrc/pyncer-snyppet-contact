@@ -74,6 +74,20 @@ class ProfileMapperQuery extends AbstractRequestMapperQuery
             return true;
         }
 
+        if ($left === 'email_verified' &&
+            is_bool($right) &&
+            ($operator === '=' || $operator === '!=')
+        ) {
+            return true;
+        }
+
+        if ($left === 'phone_verified' &&
+            is_bool($right) &&
+            ($operator === '=' || $operator === '!=')
+        ) {
+            return true;
+        }
+
         if ($left === 'enabled' &&
             is_bool($right) &&
             ($operator === '=' || $operator === '!=')
