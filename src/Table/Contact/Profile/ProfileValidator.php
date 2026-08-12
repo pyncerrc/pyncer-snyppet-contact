@@ -14,6 +14,7 @@ use Pyncer\Validation\Rule\RequiredRule;
 use Pyncer\Validation\Rule\StringRule;
 use Pyncer\Validation\Rule\UidRule;
 
+use const Pyncer\Snyppet\Contact\EMAIL_ALLOW_UPPERCASE as PYNCER_CONTACT_EMAIL_ALLOW_UPPERCASE;
 use const Pyncer\Snyppet\Contact\PHONE_ALLOW_E164 as PYNCER_CONTACT_PHONE_ALLOW_E164;
 use const Pyncer\Snyppet\Contact\PHONE_ALLOW_NANP as PYNCER_CONTACT_PHONE_ALLOW_NANP;
 use const Pyncer\Snyppet\Contact\PHONE_ALLOW_FORMATTING as PYNCER_CONTACT_PHONE_ALLOW_FORMATTING;
@@ -75,7 +76,9 @@ class ProfileValidator extends AbstractValidator
 
         $this->addRules(
             'email',
-            new EmailRule(),
+            new EmailRule(
+                allowUppercase: PYNCER_CONTACT_EMAIL_ALLOW_UPPERCASE,
+            ),
             new StringRule(
                 maxLength: 125,
                 allowNull: true,
