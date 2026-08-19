@@ -60,6 +60,16 @@ class ContactModel extends AbstractModel
         return $this;
     }
 
+    public function getAlias(): ?string
+    {
+        return $this->get('alias');
+    }
+    public function setAlias(?string $value): static
+    {
+        $this->set('alias', $this->nullify($value));
+        return $this;
+    }
+
     public function getName(): string
     {
         return $this->get('name');
@@ -70,13 +80,13 @@ class ContactModel extends AbstractModel
         return $this;
     }
 
-    public function getAlias(): ?string
+    public function getDescription(): ?string
     {
-        return $this->get('alias');
+        return $this->get('description');
     }
-    public function setAlias(?string $value): static
+    public function setDescription(?string $value): static
     {
-        $this->set('alias', $this->nullify($value));
+        $this->set('description', $this->nullify($value));
         return $this;
     }
 
@@ -130,8 +140,9 @@ class ContactModel extends AbstractModel
             'mark' => null,
             'insert_date_time' => $dateTime,
             'update_date_time' => null,
-            'name' => '',
             'alias' => null,
+            'name' => '',
+            'description' => null,
             'verify' => false,
             'private' => false,
             'enabled' => false,

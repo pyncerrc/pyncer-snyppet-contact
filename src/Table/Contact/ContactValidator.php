@@ -48,6 +48,14 @@ class ContactValidator extends AbstractValidator
         );
 
         $this->addRules(
+            'alias',
+            new StringRule(
+                maxLength: 50,
+                allowNull: true,
+            ),
+        );
+
+        $this->addRules(
             'name',
             new RequiredRule(),
             new StringRule(
@@ -56,9 +64,9 @@ class ContactValidator extends AbstractValidator
         );
 
         $this->addRules(
-            'alias',
+            'description',
             new StringRule(
-                maxLength: 50,
+                maxLength: 16000,
                 allowNull: true,
             ),
         );
