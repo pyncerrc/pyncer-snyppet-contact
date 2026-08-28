@@ -55,4 +55,34 @@ class ProfileMapper extends AbstractMapper
             $mapperQuery,
         );
     }
+
+    public function selectAllByEmail(
+        int $contactId,
+        string $email,
+        ?MapperQueryInterface $mapperQuery = null,
+    ): MapperResultInterface
+    {
+        return $this->selectAllByColumns(
+            [
+                'contact_id' => $contactId,
+                'email' => $email,
+            ],
+            $mapperQuery,
+        );
+    }
+
+    public function selectAllByPhone(
+        int $contactId,
+        string $phone,
+        ?MapperQueryInterface $mapperQuery = null,
+    ): MapperResultInterface
+    {
+        return $this->selectAllByColumns(
+            [
+                'contact_id' => $contactId,
+                'phone' => $phone,
+            ],
+            $mapperQuery,
+        );
+    }
 }
