@@ -1,6 +1,7 @@
 <?php
 namespace Pyncer\Snyppet\Contact\Component\Forge\Contact;
 
+use Pyncer\App\Identifier as ID;
 use Pyncer\Snyppet\Contact\Table\Contact\Profile\ProfileMapper as ContactProfileMapper;
 
 use function Pyncer\date_time as pyncer_date_time;
