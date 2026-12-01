@@ -2,9 +2,14 @@
 namespace Pyncer\Snyppet\Contact\Table\Contact\Organization;
 
 use Pyncer\Data\Mapper\AbstractRelationMapper;
+use Pyncer\Database\ConnectionInterface;
 
 class OrganizationRelationMapper extends AbstractRelationMapper
 {
+    public function __construct(ConnectionInterface $connection) {
+        parent::__construct($connection);
+    }
+
     public function getTable(): string
     {
         return 'contact__organization';

@@ -65,7 +65,7 @@ class Install extends AbstractInstall
             ->serial('id')
             ->int('contact_profile_id', IntSize::BIG)->index()
             ->string('key', 50)->index()
-            ->string('value', 250)
+            ->string('value', 250)->index()
             ->bool('preload')->default(false)->index()
             ->index('#unique', 'contact_profile_id', 'key')->unique()
             ->foreignKey(null, 'contact_profile_id')

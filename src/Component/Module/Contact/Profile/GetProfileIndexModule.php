@@ -8,7 +8,6 @@ use Pyncer\Data\MapperQuery\MapperQueryInterface;
 use Pyncer\Data\Model\ModelInterface;
 use Pyncer\Snyppet\Contact\Table\Contact\Profile\ProfileMapper;
 use Pyncer\Snyppet\Contact\Table\Contact\Profile\ProfileMapperQuery;
-use Pyncer\Snyppet\Contact\Table\Contact\Profile\ProfileModel;
 
 class GetProfileIndexModule extends AbstractGetIndexModule
 {

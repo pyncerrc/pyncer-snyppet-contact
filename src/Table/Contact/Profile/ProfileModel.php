@@ -157,7 +157,7 @@ class ProfileModel extends AbstractModel
             'email_verified' => false,
             'phone_verified' => false,
             'pending' => false,
-            'enabled' => true,
+            'enabled' => false,
         ];
     }
 }

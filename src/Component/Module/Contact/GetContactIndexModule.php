@@ -7,7 +7,6 @@ use Pyncer\Data\Mapper\MapperInterface;
 use Pyncer\Data\MapperQuery\MapperQueryInterface;
 use Pyncer\Snyppet\Contact\Table\Contact\ContactMapper;
 use Pyncer\Snyppet\Contact\Table\Contact\ContactMapperQuery;
-use Pyncer\Snyppet\Contact\Table\Contact\ContactModel;
 
 class GetContactIndexModule extends AbstractGetIndexModule
 {
